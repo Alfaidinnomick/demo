@@ -14,22 +14,22 @@ const Footer = () => {
             Artisanal coffee experience focused on the chemistry of flavor and the warmth of community.
           </p>
           <div className="flex gap-4">
-            <a
+            <Link
               className="w-10 h-10 rounded-full bg-stone-200 dark:bg-stone-800 flex items-center justify-center hover:bg-secondary hover:text-white transition-all"
-              href="#"
+              to="/"
             >
               <span className="material-symbols-outlined text-sm" data-icon="share">
                 share
               </span>
-            </a>
-            <a
+            </Link>
+            <Link
               className="w-10 h-10 rounded-full bg-stone-200 dark:bg-stone-800 flex items-center justify-center hover:bg-secondary hover:text-white transition-all"
-              href="#"
+              to="/"
             >
               <span className="material-symbols-outlined text-sm" data-icon="location_on">
                 location_on
               </span>
-            </a>
+            </Link>
           </div>
         </div>
         {/* Links Column 1 */}
@@ -47,28 +47,28 @@ const Footer = () => {
               </Link>
             </li>
             <li>
-              <a
+              <Link
                 className="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 hover:translate-x-1 transition-transform inline-block"
-                href="#"
+                to="/"
               >
                 Brew Guides
-              </a>
+              </Link>
             </li>
             <li>
-              <a
+              <Link
                 className="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 hover:translate-x-1 transition-transform inline-block"
-                href="#"
+                to="/"
               >
                 Wholesale
-              </a>
+              </Link>
             </li>
             <li>
-              <a
+              <Link
                 className="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 hover:translate-x-1 transition-transform inline-block"
-                href="#"
+                to="/"
               >
                 Careers
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -79,28 +79,28 @@ const Footer = () => {
           </h5>
           <ul className="flex flex-col gap-4 font-sans text-sm tracking-wide">
             <li>
-              <a
+              <Link
                 className="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 hover:translate-x-1 transition-transform inline-block"
-                href="#"
+                to="/"
               >
                 Privacy Policy
-              </a>
+              </Link>
             </li>
             <li>
-              <a
+              <Link
                 className="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 hover:translate-x-1 transition-transform inline-block"
-                href="#"
+                to="/"
               >
                 Terms of Service
-              </a>
+              </Link>
             </li>
             <li>
-              <a
+              <Link
                 className="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 hover:translate-x-1 transition-transform inline-block"
-                href="#"
+                to="/"
               >
                 Shipping Info
-              </a>
+              </Link>
             </li>
             <li>
               <Link

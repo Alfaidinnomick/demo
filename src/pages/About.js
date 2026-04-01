@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const About = () => {
   return (
@@ -141,12 +142,12 @@ const About = () => {
                 We don't just serve coffee; we serve a moment of clarity. Whether it's a meticulously brewed V60 pour-over or a velvet-textured flat white, the goal is always the same: total sensory immersion.
               </p>
               <div className="pt-4">
-                <a
+                <Link
                   className="inline-block px-10 py-4 bg-primary text-on-primary rounded-full font-bold hover:bg-primary-container transition-colors"
-                  href="#"
+                  to="/"
                 >
                   Explore Our Menu
-                </a>
+                </Link>
               </div>
             </div>
           </div>
